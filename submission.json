@@ -1,0 +1,6 @@
+{
+    "prompt": "A dimly lit tailor's workshop. In the foreground, an elaborately fitted suit jacket hangs on a dress form — it is visibly distorted, pulling and puckering in strange ways, clearly tailored to fit one very specific human body with unusual posture. Every seam compensates for some quirk. Next to it, a simpler suit jacket hangs naturally and smoothly on a second dress form. On the workbench nearby, a single worn photograph of one particular man. Cinematic lighting, shallow depth of field, photorealistic. No text, no labels, no diagrams. A scene a photographer could have captured in a real tailor's shop.",
+    "model": "DALL-E 3",
+    "concept": "Overfitting",
+    "metaphor": "A suit tailored so precisely to one person's quirks it fits only them and distorts on anyone else — a simpler suit beside it fits all. Specificity that destroys generalization."
+  }
